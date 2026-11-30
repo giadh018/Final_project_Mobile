@@ -1,4 +1,4 @@
-export type Category = 'Nature' | 'Sports' | 'Food' | 'Art' | 'Crafts' | 'Adventure';
+export type Category = 'Nature' | 'Sports' | 'Food' | 'Art' | 'Crafts' | 'Adventure'| 'Other';
 
 export const categories: Category[] = [
   'Nature',
@@ -7,6 +7,7 @@ export const categories: Category[] = [
   'Art',
   'Crafts',
   'Adventure',
+  'Other',
 ];
 
 export type Activity = {
@@ -18,6 +19,20 @@ export type Activity = {
   duration: string;
   price: string;
   description: string;
+  startsAt?: string;
+  endsAt?: string;
+  latitude?: number;
+  longitude?: number;
+
+  organizerName?: string;
+  organizerAbout?: string;
+  email?: string;
+  phone?: string;
+  languages?: string[];
+  services?: string[];
+  importantInfo?: string;
+  included?: string;
+  bringWithYou?: string;
 };
 
 export const activities: Activity[] = [
@@ -40,6 +55,8 @@ export const activities: Activity[] = [
     duration: '1 hour',
     price: 'Free',
     description: 'Join a relaxed walk in Kaivopuisto and meet new people.',
+    latitude: 60.1555,
+    longitude: 24.9565,
   },
   {
     id: '2',
@@ -50,6 +67,8 @@ export const activities: Activity[] = [
     duration: '2 hours',
     price: 'Free',
     description: 'Try some board games at Oodi. Beginners are welcome.',
+    latitude: 60.1739,
+  longitude: 24.9384,
   },
   {
     id: '4',
